@@ -1,12 +1,60 @@
 {
   "source": "Google News RSS (Taiwan)",
-  "updated_at": "2026-12-19T17:09:28+00:00",
+  "updated_at": "2026-12-20T05:11:25+00:00",
   "items": [
+    {
+      "title": "國泰世華銀遭外部攻擊宣布啟動安全應變機制| 金融要聞| 產經 - udn",
+      "source": "udn",
+      "time": "12/20 12:21",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HMER5QzNsUXdabFFob1Y1NkI5LVROSHg5bDU5Y1E1Y0JoXzFRa2o5dENGWFJJaDJYVV9mTXl3VnpWMHFVS0J3ZWxfWmxEd0hp?oc=5"
+    },
+    {
+      "title": "印尼看護工今上街爭加薪休假 SBIPT理事長：我們不是要對抗台灣人 - Yahoo新聞",
+      "source": "Yahoo新聞",
+      "time": "12/20 10:20",
+      "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxQNmVZNnVlT2lCU2FGQ3NCd0RKaGJuVENKUmNzY2cyN2pqMW5DTGhOcEpUMU9wZHZSZVBSZm84a01vZUtlTllGV01LUGgxNkFpX1AxNGRzV2RORVBxV1g3TWljbVBBeDBuODVkRkluUE54V20tOEJFTDJFSDZwRTNXenE1amhkTWEtLVdwSGZPUjBsQThLMmRDTGw2UVVJcWZyR2drX2hUajBvTTdOR2ZoUUxyZUgwWDhodzFUWTZTQ3RFOTMyVDU1WHVVSjRHcUdaU1h3T3h6WlMtZ1Jhb3NzdHF4MHQ4MW41M2d1WFpJZWNoOV85alZoZVJpT3c4ZHhGRldseWdSaWNJWjkyek9XSlhSZFRwaDNQYnVNWk5kOUxUYktqd2trS1RiQk14TUJzUDFzX1I2Tm5iNFBoZklIam5jc1ZUdGxsaDNEeXN2cllqTjdGRlFpM3prNkh6aUpJN3ZxRncxOXlPTHFIMkR0RmZxMk5GaGZCdF9ZdDF2Q1BVR2dPOVQ0bUVBVXFPckVDZkpXQQ?oc=5"
+    },
+    {
+      "title": "傳轟藍白協調！傅崐萁嗆「談到哪哪都死」 直接點名4縣市 - 三立新聞",
+      "source": "三立新聞",
+      "time": "12/20 08:12",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KY2FnSE1hUnVPekpKSHNHclhIZUgyN1BKYkdIcHRFcjdGRXRhVFVXRkcwTTF5SWJmeDBLMXZtVXRCbDk1SFptSNIBTEFVX3lxTE9CSk9MSTVsdndTYmZPYVN3djJ5MkRCb3BGZHQ1MFA1QloyZ3N0QW1aN28tWmY0WVRadkNtNkJtdmw1cHdrRTBIYXk2Q00?oc=5"
+    },
+    {
+      "title": "強烈冷氣團要來了！全台凍爆 一地區體感「剩2度」 - ETtoday新聞雲",
+      "source": "ETtoday新聞雲",
+      "time": "12/19 19:18",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWYnd1Q29vQ0RyNGdyS01kYk1OZ01rV2FkdmtERENYVlZwXzU2NmhJWVBLYmdVWjdpX3JPbXduUmV2Y2dqOFdxQ3hyTGFrcTVJNTg4Zi14X283UUU5QVHSAUtBVV95cUxNTVlXV0xxZEdabHkxWV9uNTljdlBpTVliUUExdHZxNC13cDJ5TXRxMG1WazZ5R1d4Y256QVV1UmFPVVBPV3dKNWFOQk0?oc=5"
+    },
+    {
+      "title": "川普又點名台灣！美方重大宣布 - 東森新聞",
+      "source": "東森新聞",
+      "time": "12/20 08:05",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQQ1d4T3lsdVcwNTh1NF9FMDBOX2RKaDZvc0M5ZmltdUlBUlFibHhnUkpYVTlmVkFIZmdkWnIxM3lVaWdjeVFleXJhaVZMeU1palRz?oc=5"
+    },
+    {
+      "title": "澄清與習近平幾乎沒談台灣 川普：希望台海和平 - 自由時報",
+      "source": "自由時報",
+      "time": "12/20 05:30",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41cm9vRDFIclh5dlVDTGs4YW5rSFl3VDRMbDVaU2xZS185OXFYaFJWMTA2NHhJSk15ZnZnZE56Wnd5X2kyNXBUUFJPa1E5dWVTR2tvVXAtMHhwQXhWaDRqWNIBZkFVX3lxTE1TLWZQT0g1aGZPalo0bVJwRXdZclpRcmhFUnpxVE42ampRaXJ4UW56X1AtMXZmRVgtNE80Z2dOZnByTER0SjlFelJ3UUJOalR3UUFPQVZwSFV6Zl9udk9vLWFMOGYxQQ?oc=5"
+    },
     {
       "title": "台南殺警二審改無期…翁曉玲：蔡英文、賴總統廢死縱容 司法向凶手傾斜 - UDN",
       "source": "UDN",
       "time": "12/19 22:24",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sTnptZmxCWWxfUkNBSE9WcVJici02WkgwdElXWU1MczVzaHlhbVVfV19qSDUtMC1aNERONkY4YjRqZnJtTWZfMWQxbmJVTmdq0gFWQVVfeXFMT3pycnI4M1BneEFQV0R1ZjZEdUEtY1BUNG5OUExQa0VBR2VlV09hWElmbjNydmdVMnVFeDZGbndUdE1vUVVnaGo0a0JDLVVpUEM1ak1SYmc?oc=5"
+    },
+    {
+      "title": "敗選到卸任…突曬8年前合照！她淚灑懷中「全因韓國瑜」陳其邁吐心聲 - Yahoo新聞",
+      "source": "Yahoo新聞",
+      "time": "12/20 10:42",
+      "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxQc0lrblotMERRSEZITEpVUm0weTBXWHVhdHZtNHZJZDlzSG5MZGlwamFJSkJ6VzRLRENranFwQzRDSmhaV0Fidi1EUkhvOUdGVW8wMWZXcW5SSkZyRkJRZUxTeFo2RW1VUU9taTlNTVRyd0lUTGJ0cl9IV3RfZ2xlVkwwNDgwWnA3TmUxZUNXR3BZby1QYVRNMHlZUlhvNWxqT29LekRPYUY5OUM4RHJ0cVhlcXh3Y3FGYll3d0NVNFBmRXFhenB4MXQzZ25VdFU0dFpibGdEcDJ3bTducHlYWkJHaHRIZE9FMkpoRVdNTVFSOHlrZ3d6Z1BDVWVEck4wYm5NY1ExMkJnZDdIT0lPalR1eWJ2ckZwbGdNM3RJU1JLMUFjOHRNTmxoaEtwUkw3MTlkM2tjRUp6bDVQWHFURFMxbnFTa083SVd6SjZBREp1Mi01YkFzRWlVaFQ4RUx0R3NQY3o3bUJIWFFTenQwM0xISy1WMTdhUUZRbHhIM21BUUpjTVJTRjVPa1hfS3hQSXlfMnJDbzNNNnNxWXc?oc=5"
+    },
+    {
+      "title": "快訊／蔣萬安公佈第一波小內閣！延攬藍綠白人才 向陳其邁借將 | 政治快訊 | 要聞 - NOWnews今日新聞",
+      "source": "NOWnews今日新聞",
+      "time": "12/19 09:40",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14RUZuNHAtYjJTaHVKaG4tdE0tSXNGc0ZiajhnYTlYSEhieGRnTG9LNnRnS19HRzRXM2trZlJDSnBOTV9HZUI1Z3M2TTY?oc=5"
     },
     {
       "title": "比上屆少2762票連任民眾黨主席 黃國昌發聲 - 三立新聞",
@@ -15,64 +63,16 @@
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BV3ExQnhDTG9OQU1UZG1VVDBOb09mN0gzNGpnVHg2MXdhSThEQjh6SVl3NjllUTRVb3d5NmVQTzJKVFAtWS03NtIBTEFVX3lxTE1tV2dfLXZEbjY1NW5xb1g1S2JrNzlnQ2puczJmTGg1cFl3SXRoMlJoR3p5YnRod01fOG1ZN1JURTZpajBLSldMVVB6aEw?oc=5"
     },
     {
-      "title": "北捷認了！收走緬懷余家昶花束：有立刻擺回 - Yahoo新聞",
+      "title": "盧特尼克公開時間軸 影響黃仁勳去留 - Yahoo新聞",
       "source": "Yahoo新聞",
-      "time": "12/19 17:39",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOQS1zS1R6ZFFoNjZScHRHR1NJT2JPYThlZ1pMWUctYTNETlpNdkpVV2hvdlBKak44V204d3NkWG5NMy1UcGNCWGticVltSHExcExLdzVZZTRoYXFTcUJRMWlLMThXTkJ5R29zRy0tZlMxX0M2dVhfRXdNbmRzQ2lZRDNFRE42SENlLTkzQS0wMFZ3RENackpEOXNfeHhMdHIyanQ2V2RnQ3l2VWFKQUdBTzR1MWNXcUZjTkkxc0pibG1RVDc5aGdWZTZvLXBud1ZIQkFuUUZMcUwwMkZLaDU0Q3NLX2J4Q2YyR0VnUG5TNnBodFljU1V2Z25FcTF2djZnME5uRS0wU3RFZ0pGOHhpVUhLS2xWQW04WHVwX2tYM2NKRmEtc0VLUkFTdVJMQQ?oc=5"
+      "time": "12/20 09:05",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOTFxd2FNUFpGV2pQa19Ld0xqNTgwdDM4Q2EzdWNjODdHbkVhc0otU3V3WkVGREVlTk9ZM3kzMnBSbXJ0X2V1bzllMXFEd0wtTzMwcVJYS29FUzNVNWllY1g5REswTXo1OFZWWHlkdW92Z0V3Wk5TV1VJQzhNa2lXTU1zMWFDaDVPcDVVLXNhM0JCcHloaTJMd1FQZDNlOWJhd0E0bE1nenVPdThZa01HU3JGWDJEUDRqbGpNOURsVlBSU1NOeFJUbXpBNEhQNzhqUEpvbXFsMkNZVkFnSkQtUW5KNEhXc25IdTVkMndlTjVGaFhJaUU2SkxPZUljQTJ0OWFuN2VfNmh6UHZjQU9VRVItSnY?oc=5"
     },
     {
-      "title": "民眾黨索資北大查沈伯洋！秦慧珠揪「1點」打臉白營 - 三立新聞",
-      "source": "三立新聞",
-      "time": "12/19 20:32",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhcU54V1hTc3FRUlFKZjRieU04dml3a3BjVDhTdDFEZDVUWm1sWXpGdF9Nam9NXzR6ZkpUZ1I4VXRzMW9qSlVOX9IBTEFVX3lxTFBUcFZHT2pUeEx2elhWSWZsd3EtNElncG91SGd1UDFwRVhhdWhVVFp5WjI2VnZWaFUxeHlZeEZRcFZSbE56UzZ3YzJoMUk?oc=5"
-    },
-    {
-      "title": "「普發1萬通過」過年領紅包！吳思瑤轟國民黨偽君子：還欠人民94%總預算 - 三立新聞",
-      "source": "三立新聞",
-      "time": "12/19 10:21",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xWEJfMk1NSy1kTzJocmFjcU5QUmNOVHNoOGVVMTlDZGN0eE1xTklTSW1sc1FuTEFOMno0cWpyTDJDaTJITGFtctIBTEFVX3lxTE9nUUhCcEFZMm0tTVBnM0NqeVFSSzB6MXQyeXpIc1JEOHF5cFhWNGVwOGFSRVI5VU9jVE1HX2NEM3JCTTE3enpqLUZKQ1U?oc=5"
-    },
-    {
-      "title": "全台凍番薯！1地區「體感掉到剩1度」 - 東森新聞",
-      "source": "東森新聞",
-      "time": "12/19 22:29",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vZnoxeWlPeWpxRzhXX1ZqS1lCSWtSV1p3ZW9MN1E0RkRKcWJEQUJLRUlNYzVmZDg0WjEzYXRXNnVPd2hFNWh0WHMzV3NKSHRiX0Zlag?oc=5"
-    },
-    {
-      "title": "不是黃國昌！民眾黨大將任新北副市長 李四川小內閣名單曝光：楊智伃也入閣 | 李瑋萱 | 新聞 - 風傳媒",
-      "source": "風傳媒",
-      "time": "12/19 15:32",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNFpPN2lYQ0FnbnhFbWtSaUNTdjRrUmc4RGVMT3hEczhYeDQ5a2xhYXY5Zm5kUWlRUWhvU09vVl9yNkNXQTV2T1BkdzBwQQ?oc=5"
-    },
-    {
-      "title": "九合一地方選舉公職當選人12/25就職 13議員、3鄉鎮長在押 - Yahoo新聞",
-      "source": "Yahoo新聞",
-      "time": "12/19 18:31",
-      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPNzdnWXY2cThKNWZpbUZrbGZUS1owXzM0by1xVERnR3ZyMTdjSmZOX1ZrWXlGMklDTVYyYVJxdE1TTnZpTTdBTldPbFhadWdwSUwxT3NuY2c1VFBhdVRoZ1kybmRLRERaSUhjT0lKZlhpOTNlVjN5X243RlNTUmxxU01EX3g4aHpkb0h3dG5lNWRiVlUydWZRMi1Nd285TlRWZ1ZidlV5SkNiMl9wUUdkc1lKUnJoamkxd29QbHUwN3VIY0ljMzE5NW54N0dSN2VVbUZBdjNNQmRqRUc4RjZRZG9WblZmVGxsQV83c29tRTlweE1lWHUwUUUyQ25vTEVFVU1UdFJBcHcxcDQ3bDV1QXFMMUt5TTVIUlRIRXJYTFZRY25zVXBkUTlHUjl2MmFMWndabmdwREU0aXpRQUVHcUtmTkFUT2oxQ2JrclMtbDRqcUhRTjU5dnFuM180Skl4bnplcHFn?oc=5"
-    },
-    {
-      "title": "川普稱台灣晶片「中國製造」！外媒質疑混淆兩岸定位 | 國際要聞 | 全球 - NOWnews今日新聞",
-      "source": "NOWnews今日新聞",
-      "time": "12/19 08:33",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxUEk3Z09ZV2VsYnhVT3l1clVZZGhyTmxWMW1sTXdTMU9NampCXzBIZERiX1pDandSRW85dlZCM0FlTmhtODJaV19yWHU?oc=5"
-    },
-    {
-      "title": "賴總統策勵會談立委補選：盡量不要由現任議員參選 - UDN",
-      "source": "UDN",
-      "time": "12/19 14:01",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5TkdoRUpoRmNPSGRTQXZUdnk3YWx2VEdaaDc4WG01eVhkYS1xU2UtcmV0eFE5ZXl6TG90WnlhUE5hLXh5V0prbndLQVNvWkRadWhZ0gFYQVVfeXFMTzh1c1lUSmRzRHNsX2YzdUdsTmRISUpmV2U1ZElfeV9GdXJvMmYyUC1fMG1MMkRSbXl2RVVHdEhSTDY5SkZsbjJSclpCMlJibElfVTFxLWRrYQ?oc=5"
-    },
-    {
-      "title": "紐時揭黃仁勳「華府操盤手」真面目！昔斥拜登新規「瘋狂」 應優先考量輝達營收 - Yahoo股市",
-      "source": "Yahoo股市",
-      "time": "12/19 17:55",
-      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOTFFSRGF5MUNlM3d2RWFVdnJVZG1kNzEtUUpqc2lNeHViTFlSNTdna0FscmY1TzRpeEFRaEQ2aUQ3d08wUUdra3V1Q1FaX2JBRVpUWG5tdVR3QW14T2RnSVc2Z2laVUh1S1Awa29sYVVIdHh0MnNLTXAtdE9aeDc1bDgyM0hJZGVLckJPeFZKeUE4VW84MHlfTjNCOUtvbXptbXN4TzF4RHBRVkMwYUItVjJyNVVLSUN6cUdQSm82WkdUWlpTVUlhd1JGYU5CaXNIYWJzSmh2bzNaeXRwTG5XVld0LVNwbkdCelZUMXphT0xXQVlURnp6QXRaejgzdTRZZDlmeXdYWGoyZGNuSnhscFJGUXoyWXNiWEU2MlpiNVZ0aFkteVpNSGZ6c3pUN3VWWWFpRUZZQlBqeGJlLWdWYnNhcnl6TFhzWHpCTTdnRkxYbHFqZ3VMcW5nODFpRkpEVjgyaGN6bEg?oc=5"
-    },
-    {
-      "title": "黃仁勳外遇對象黃樂傳現身上海、遭禁止離境 知情人士：已被中共拋棄 - 世界新聞網",
-      "source": "世界新聞網",
-      "time": "12/19 11:23",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IWmZWalJIZlFqSHpIM2p1U1EtR0tXR2EwSEw5a2ZQblB5aXVFM3ViTmdqTXlGLWN3Y3JHVHpPRm11aDZNVzJUTGt4S09xXzI3a1FKWi0xZXA5VDdTLWtaeFJn0gFnQVVfeXFMTU1HSjdpRlpiRW00NktYdGM0ODJSTnVtMi1WQnlRWm9XQ0dGN2ZibXBHX1FLRzluTlEtVjhEb1hsc2VDR2YxVHU4bzJLWkFNYVN1QXBzODJvRElXRG1XUWphTUJ1cHVJZw?oc=5"
+      "title": "塞國炸藥廠驚爆16死1700傷 《紐時》：美情報顯示俄應負責 - 自由時報",
+      "source": "自由時報",
+      "time": "12/20 07:59",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oVVgxZzhQNlhNRXVacHdnMW9YcVB0V1hWbWo4czF0cFFXdEczeHR6eGR6ejk0UmpYc056TjVBUUlfajNDUy1xTHVvMkRrN1pHWnNIdHF4TzVWUEJSMThDUU5tVFVNd9IBa0FVX3lxTE9YaVN4ZjBMT09jRi1WSVp1RVFyck4tc21vVVpVcFZsclNYZlBMS3RsOGlXelhPVzFaWkVGMmNJRG84SDRSLTFMT1BHcnhqOHlWTDNDdmREM3dBVkZyN0NlMm1vdmVaUkxkWGQ0?oc=5"
     }
   ]
 }
